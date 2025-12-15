@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "email": "john.doe@example.com",
+    "password": "password123",
+    "firstName": "John",
+    "lastName": "Doe",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "bio": "Software engineer and coffee enthusiast",
+    "joinedDate": "2020-01-15"
+  },
+  {
+    "id": "2",
+    "email": "jane.smith@example.com",
+    "password": "secure456",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "bio": "Designer and creative thinker",
+    "joinedDate": "2021-03-22"
+  },
+  {
+    "id": "3",
+    "email": "bob.wilson@example.com",
+    "password": "bobwilson789",
+    "firstName": "Bob",
+    "lastName": "Wilson",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "bio": "Product manager at tech startup",
+    "joinedDate": "2019-06-10"
+  }
+]
