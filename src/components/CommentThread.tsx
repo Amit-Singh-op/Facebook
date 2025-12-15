@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Comment } from '../data/mockPosts';
 import { CommentInput } from './CommentInput';
-import { ReactionBar } from './ReactionBar';
 import { formatTimeAgo } from '../utils/helpers';
 
 interface CommentThreadProps {
@@ -99,10 +98,10 @@ export const CommentThread: React.FC<CommentThreadProps> = ({
               key={reply.id}
               comment={reply}
               currentUserAvatar={currentUserAvatar}
-              onAddReply={(text) => {
+              onAddReply={() => {
                 // Handle nested reply
               }}
-              onToggleReaction={(reactionType) => {
+              onToggleReaction={() => {
                 // Handle nested comment reaction
               }}
               level={level + 1}

@@ -1,0 +1,9 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { StoriesRail } from './StoriesRail';
+import { ShortcutsRail } from './ShortcutsRail';
+export const RightRail = ({ stories, shortcuts }) => {
+    return (_jsxs("aside", { className: "hidden lg:block w-80 fixed right-0 top-0 h-screen overflow-y-auto pt-20 px-4 space-y-6 pb-8", children: [_jsx(StoriesRail, { stories: stories }), _jsx(ShortcutsRail, { shortcuts: shortcuts }), _jsxs("div", { className: "bg-white rounded-lg shadow-sm border border-gray-300 overflow-hidden", children: [_jsx("div", { className: "p-4 border-b border-gray-200", children: _jsx("h3", { className: "font-bold text-sm", children: "Sponsored" }) }), _jsx("div", { className: "space-y-3 p-3", children: [
+                            { title: 'Great Products', image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop' },
+                            { title: 'New Arrivals', image: 'https://images.unsplash.com/photo-1506157786151-b8491531f063?w=300&h=200&fit=crop' },
+                        ].map((item, idx) => (_jsxs("button", { className: "w-full text-left rounded-lg overflow-hidden hover:opacity-80 transition-opacity", "aria-label": item.title, title: item.title, children: [_jsx("img", { src: item.image, alt: item.title, className: "w-full h-24 object-cover rounded-lg mb-2" }), _jsx("p", { className: "text-xs font-semibold text-gray-700", children: item.title })] }, idx))) })] }), _jsxs("div", { className: "text-xs text-gray-600 space-y-2", children: [_jsx("div", { className: "flex flex-wrap gap-1", children: ['Privacy', 'Terms', 'Advertising', 'Cookies', 'Help'].map((item) => (_jsx("button", { className: "hover:underline", "aria-label": item, title: item, children: item }, item))) }), _jsx("p", { children: "\u00A9 2024 Facebook Feed" })] })] }));
+};

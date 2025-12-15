@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { ThumbsUp, Heart, Laugh, AlertCircle, Frown, Zap } from 'lucide-react';
-import { getReactionEmoji } from '../utils/helpers';
+import { ThumbsUp } from 'lucide-react';
 
 interface ReactionBarProps {
   onReaction: (type: string) => void;

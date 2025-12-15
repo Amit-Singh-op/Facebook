@@ -2,10 +2,9 @@ import React, { useState } from 'react';
 import { Post, Comment } from '../data/mockPosts';
 import { CommentInput } from './CommentInput';
 import { CommentThread } from './CommentThread';
-import { ReactionBar } from './ReactionBar';
 import { ReactionPill } from './ReactionPill';
 import { ShareModal } from './ShareModal';
-import { MessageCircle, Share2, Repeat2 } from 'lucide-react';
+import { MessageCircle, Share2 } from 'lucide-react';
 import { formatTimeAgo, getTotalReactionCount } from '../utils/helpers';
 import { useFeedStore } from '../store/feedStore';
 

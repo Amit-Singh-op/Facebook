@@ -25,7 +25,7 @@ interface FeedState {
   sharePost: (postId: string) => void;
 }
 
-export const useFeedStore = create<FeedState>((set, get) => ({
+export const useFeedStore = create<FeedState>((set) => ({
   posts: [],
   loading: false,
   error: null,

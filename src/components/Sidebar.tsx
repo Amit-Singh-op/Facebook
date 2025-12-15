@@ -1,5 +1,5 @@
 import React from 'react';
-import { User, Home, Tv, Users, MessageSquare } from 'lucide-react';
+import { Home, Tv, Users, MessageSquare } from 'lucide-react';
 
 interface SidebarProps {
   userName: string;

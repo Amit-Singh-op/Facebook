@@ -1,10 +1,8 @@
 import React, { useEffect } from 'react';
 import { PostComposer } from './PostComposer';
 import { PostCard } from './PostCard';
-import { StoriesRail } from './StoriesRail';
-import { ShortcutsRail } from './ShortcutsRail';
 import { useFeedStore } from '../store/feedStore';
-import { mockUsers, mockStories, mockShortcuts } from '../data/mockUsers';
+import { mockUsers } from '../data/mockUsers';
 
 export const Feed: React.FC = () => {
   const { posts, loading, getPosts } = useFeedStore();
