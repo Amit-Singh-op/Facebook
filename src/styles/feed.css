@@ -1,0 +1,89 @@
+.feed-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.feed-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.feed-welcome {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.feed-welcome h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1c1e21;
+  margin-bottom: 8px;
+}
+
+.feed-welcome p {
+  font-size: 14px;
+  color: #65676b;
+  margin-bottom: 20px;
+}
+
+.feed-placeholder {
+  background-color: #f0f2f5;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.feed-placeholder p {
+  font-size: 14px;
+  color: #65676b;
+  margin: 8px 0;
+}
+
+.feed-placeholder p:first-child {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .feed-main {
+    padding: 12px;
+  }
+
+  .feed-welcome {
+    padding: 24px 16px;
+  }
+
+  .feed-welcome h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .feed-main {
+    padding: 8px;
+  }
+
+  .feed-welcome {
+    padding: 16px 12px;
+    border-radius: 4px;
+  }
+
+  .feed-welcome h1 {
+    font-size: 20px;
+  }
+
+  .feed-welcome p {
+    font-size: 13px;
+  }
+
+  .feed-placeholder {
+    padding: 16px;
+  }
+}
